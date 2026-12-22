@@ -172,11 +172,18 @@ button:focus-visible { outline: 3px solid var(--ink); outline-offset: 1px; }
   .field { width: 5.6em; font-size: 12px; }
   .field input { font-size: 14px; padding: 4px 2px; }
 }
+/* 使い方の説明とフッター */
+.about { gap: 8px; }
+.about h2 { margin: 12px 0 0; font-size: 1.1rem; } .about h2:first-child { margin-top: 0; }
+.about p, .about ol, .about ul, .about dl { margin: 0; max-width: 72ch; } .about ol, .about ul { padding-left: 1.5em; }
+.about dt { font-weight: 700; margin-top: 8px; } .about dd { margin: 0; color: var(--muted); } .about a { color: var(--side-b); }
+footer { font-size: 12px; color: var(--muted); text-align: center; } footer a { color: inherit; }
 </style>
 
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "どの値を入れればいいですか？", "acceptedAnswer": {"@type": "Answer", "text": "高さ・底辺・斜辺・角度のうち、わかっている値を2つ入れてください。3つ以上入れたときは、最後に入れた2つから計算します。"}}, {"@type": "Question", "name": "角度の単位は何ですか？", "acceptedAnswer": {"@type": "Answer", "text": "度（°）で入れてください。結果には、度とラジアンの両方が出ます。"}}, {"@type": "Question", "name": "√ は入力できますか？", "acceptedAnswer": {"@type": "Answer", "text": "できます。「√2」や「2√3」のように入れてください。"}}, {"@type": "Question", "name": "直角三角形でない三角形も計算できますか？", "acceptedAnswer": {"@type": "Answer", "text": "できません。直角三角形専用です。"}}, {"@type": "Question", "name": "スマホでも使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "使えます。図の上の入力欄をタップして数値を入れてください。"}}]}</script>
 </head>
 <body>
-<noscript><h1>三角比メーカー</h1><p>直角三角形の辺や角度を2つ入れると sin・cos・tan を計算するツールです。JavaScript をオンにすると使えます。</p></noscript>
+<noscript><p>直角三角形の辺や角度を2つ入れると sin・cos・tan を計算するツールです。JavaScript をオンにすると使えます。</p></noscript>
 <div class="wrap">
   <header>
     <h1>三角比メーカー</h1>
@@ -234,6 +241,32 @@ button:focus-visible { outline: 3px solid var(--ink); outline-offset: 1px; }
     </div>
     <div id="f-groups"></div>
   </section>
+  <section class="formulas about" aria-labelledby="a-title">
+    <h2 id="a-title">三角比メーカーの使い方</h2>
+    <p>三角比メーカーは、直角三角形の図に数値を2つ入れるだけで、残りの辺と角、sin・cos・tan を計算する無料のツールです。どの辺に何を入れるかを図で確かめながら使えるので、sin と cos の取り違えを防げます。</p>
+    <ol>
+      <li>「高さ a」「底辺 b」「斜辺 c」「角 θ」のうち、わかっている2つに数値を入れます。</li>
+      <li>残りの辺と角、sin θ・cos θ・tan θ、面積がすぐに出ます。点線の枠が計算した値です。</li>
+      <li>計算に使った公式には「使用中」の印がつくので、式の確かめにも使えます。</li>
+    </ol>
+    <h2>こんな計算に使えます</h2>
+    <ul>
+      <li><b>勾配の角度</b>：底辺 1000、高さ 50 と入れると、角度は約 2.86°、斜面の長さは約 1001.25 と出ます。</li>
+      <li><b>テーパー</b>：底辺 100、角度 1° なら、高さ（片側の差）は約 1.75 です。直径の差はその2倍になります。</li>
+      <li><b>面取り</b>：C2 は高さも底辺も 2 なので、斜辺は 2√2（約 2.83）です。</li>
+      <li><b>数学の宿題の確かめ</b>：30°・45°・60° は、√ や分数を使った正確な値も表示します。</li>
+    </ul>
+    <p>角度ごとの値は<a href="table/">三角比の表（0°〜180°）</a>で、仕事での使い方は<a href="https://hibitool.com/yomimono/sankakuhi-genba/">現場で使う三角比</a>で読めます。</p>
+    <h2>よくある質問</h2>
+    <dl>
+    <dt>どの値を入れればいいですか？</dt><dd>高さ・底辺・斜辺・角度のうち、わかっている値を2つ入れてください。3つ以上入れたときは、最後に入れた2つから計算します。</dd>
+    <dt>角度の単位は何ですか？</dt><dd>度（°）で入れてください。結果には、度とラジアンの両方が出ます。</dd>
+    <dt>√ は入力できますか？</dt><dd>できます。「√2」や「2√3」のように入れてください。</dd>
+    <dt>直角三角形でない三角形も計算できますか？</dt><dd>できません。直角三角形専用です。</dd>
+    <dt>スマホでも使えますか？</dt><dd>使えます。図の上の入力欄をタップして数値を入れてください。</dd>
+  </dl>
+  </section>
+  <footer><a href="https://hibitool.com/">日々のツール（hibitool.com）</a> ・ <a href="https://hibitool.com/yomimono/">読み物</a> ・ <a href="https://hibitool.com/about.html">運営者情報</a> ・ <a href="https://hibitool.com/contact.html">お問い合わせ</a> ・ <a href="https://hibitool.com/privacy.html">プライバシーポリシー</a><br>使い方：<a href="https://hibitool.com/guide/sankakuhi/">このツールの紹介</a> ・ 図を描くなら：<a href="https://ponchie.hibitool.com/">ポンチ絵工房</a></footer>
 </div>
 
 <script>
