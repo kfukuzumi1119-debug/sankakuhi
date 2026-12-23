@@ -180,7 +180,8 @@ button:focus-visible { outline: 3px solid var(--ink); outline-offset: 1px; }
 footer { font-size: 12px; color: var(--muted); text-align: center; } footer a { color: inherit; }
 </style>
 
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "どの値を入れればいいですか？", "acceptedAnswer": {"@type": "Answer", "text": "高さ・底辺・斜辺・角度のうち、わかっている値を2つ入れてください。3つ以上入れたときは、最後に入れた2つから計算します。"}}, {"@type": "Question", "name": "角度の単位は何ですか？", "acceptedAnswer": {"@type": "Answer", "text": "度（°）で入れてください。結果には、度とラジアンの両方が出ます。"}}, {"@type": "Question", "name": "√ は入力できますか？", "acceptedAnswer": {"@type": "Answer", "text": "できます。「√2」や「2√3」のように入れてください。"}}, {"@type": "Question", "name": "直角三角形でない三角形も計算できますか？", "acceptedAnswer": {"@type": "Answer", "text": "できません。直角三角形専用です。"}}, {"@type": "Question", "name": "スマホでも使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "使えます。図の上の入力欄をタップして数値を入れてください。"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "どの値を入れればいいですか？", "acceptedAnswer": {"@type": "Answer", "text": "高さ・底辺・斜辺・角度のうち、わかっている値を2つ入れてください。3つ以上入れたときは、最後に入れた2つから計算します。"}}, {"@type": "Question", "name": "角度の単位は何ですか？", "acceptedAnswer": {"@type": "Answer", "text": "度（°）で入れてください。結果には、度とラジアンの両方が出ます。"}}, {"@type": "Question", "name": "√ は入力できますか？", "acceptedAnswer": {"@type": "Answer", "text": "できます。「√2」や「2√3」のように入れてください。"}}, {"@type": "Question", "name": "直角三角形でない三角形も計算できますか？", "acceptedAnswer": {"@type": "Answer", "text": "できません。直角三角形専用です。"}}, {"@type": "Question", "name": "スマホでも使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "使えます。図の上の入力欄をタップして数値を入れてください。"}}, {"@type": "Question", "name": "sin・cos・tan のどれを使えばいいか分かりません", "acceptedAnswer": {"@type": "Answer", "text": "斜辺と高さなら sin、斜辺と底辺なら cos、底辺と高さなら tan です。このページでは、分かっている2つを入れると、使った公式に印が付くので、選び方の確かめになります。"}}, {"@type": "Question", "name": "勾配の「%」を角度に直せますか？", "acceptedAnswer": {"@type": "Answer", "text": "直せます。5%の勾配は、底辺 100 に対して高さ 5 のことです。その2つを入れると、約2.86°と出ます。"}}, {"@type": "Question", "name": "長さの単位は何を入れればいいですか？", "acceptedAnswer": {"@type": "Answer", "text": "mm でも cm でも m でもかまいません。2つの辺を同じ単位でそろえて入れれば、答えも同じ単位で出ます。"}}]}</script>
+<style>.tsukaikata ol,.tsukaikata ul{margin:4px 0 14px;padding-left:1.5em}.tsukaikata li{margin:5px 0;line-height:1.75}</style>
 </head>
 <body>
 <noscript><p>直角三角形の辺や角度を2つ入れると sin・cos・tan を計算するツールです。JavaScript をオンにすると使えます。</p></noscript>
@@ -241,7 +242,7 @@ footer { font-size: 12px; color: var(--muted); text-align: center; } footer a { 
     </div>
     <div id="f-groups"></div>
   </section>
-  <section class="formulas about" aria-labelledby="a-title">
+  <section class="tsukaikata formulas about" aria-labelledby="a-title">
     <h2 id="a-title">三角比メーカーの使い方</h2>
     <p>三角比メーカーは、直角三角形の図に数値を2つ入れるだけで、残りの辺と角、sin・cos・tan を計算する無料のツールです。どの辺に何を入れるかを図で確かめながら使えるので、sin と cos の取り違えを防げます。</p>
     <ol>
@@ -255,6 +256,9 @@ footer { font-size: 12px; color: var(--muted); text-align: center; } footer a { 
       <li><b>テーパー</b>：底辺 100、角度 1° なら、高さ（片側の差）は約 1.75 です。直径の差はその2倍になります。</li>
       <li><b>面取り</b>：C2 は高さも底辺も 2 なので、斜辺は 2√2（約 2.83）です。</li>
       <li><b>数学の宿題の確かめ</b>：30°・45°・60° は、√ や分数を使った正確な値も表示します。</li>
+      <li><b>スロープの長さを見積もるとき</b>：60cm の段差に勾配1/12のスロープを付けるなら、高さ 60、底辺 720 と入れます。角度は約4.76°、斜面の長さは約 722.5cm です。</li>
+      <li><b>はしごを立てかけるとき</b>：長さ4m のはしごを75°で立てるなら、斜辺 4、角度 75 と入れます。届く高さは約3.86m、壁から足元までは約1.04m です。</li>
+      <li><b>屋根の勾配を角度に直すとき</b>：4寸勾配は底辺 10 に対して高さ 4 です。角度は約21.80°、斜辺は約 10.77 なので、水平の長さの約1.077倍が屋根の長さになります。</li>
     </ul>
     <p>角度ごとの値は<a href="table/">三角比の表（0°〜180°）</a>で、仕事での使い方は<a href="https://hibitool.com/yomimono/sankakuhi-genba/">現場で使う三角比</a>で読めます。</p>
     <h2>よくある質問</h2>
@@ -264,6 +268,12 @@ footer { font-size: 12px; color: var(--muted); text-align: center; } footer a { 
     <dt>√ は入力できますか？</dt><dd>できます。「√2」や「2√3」のように入れてください。</dd>
     <dt>直角三角形でない三角形も計算できますか？</dt><dd>できません。直角三角形専用です。</dd>
     <dt>スマホでも使えますか？</dt><dd>使えます。図の上の入力欄をタップして数値を入れてください。</dd>
+      <dt>sin・cos・tan のどれを使えばいいか分かりません</dt>
+      <dd>斜辺と高さなら sin、斜辺と底辺なら cos、底辺と高さなら tan です。このページでは、分かっている2つを入れると、使った公式に印が付くので、選び方の確かめになります。</dd>
+      <dt>勾配の「%」を角度に直せますか？</dt>
+      <dd>直せます。5%の勾配は、底辺 100 に対して高さ 5 のことです。その2つを入れると、約2.86°と出ます。</dd>
+      <dt>長さの単位は何を入れればいいですか？</dt>
+      <dd>mm でも cm でも m でもかまいません。2つの辺を同じ単位でそろえて入れれば、答えも同じ単位で出ます。</dd>
   </dl>
   </section>
   <footer><a href="https://hibitool.com/">日々のツール（hibitool.com）</a> ・ <a href="https://hibitool.com/yomimono/">読み物</a> ・ <a href="https://hibitool.com/about.html">運営者情報</a> ・ <a href="https://hibitool.com/contact.html">お問い合わせ</a> ・ <a href="https://hibitool.com/privacy.html">プライバシーポリシー</a><br>使い方：<a href="https://hibitool.com/guide/sankakuhi/">このツールの紹介</a> ・ 図を描くなら：<a href="https://ponchie.hibitool.com/">ポンチ絵工房</a></footer>
